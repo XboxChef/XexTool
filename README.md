@@ -25,3 +25,7 @@ This project is intended for educational, research, preservation, and developmen
 ## Contact
 
 If there is a problem, contact us at gamepreservationhq@gmail.com.
+
+## License
+
+Released under the GNU General Public License v3.0. See [`LICENSE`](LICENSE).
