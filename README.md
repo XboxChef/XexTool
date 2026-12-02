@@ -1,8 +1,8 @@
 # XexTool v6.3 — readable C++ source
 
-A hand-written, readable C++ reimplementation of **XexTool v6.3**'s own functions,
-produced for study and preservation. Each function is a faithful, human-readable
-translation of the original's logic, annotated with its original function address.
+A hand-written C++ reimplementation of **XexTool v6.3**'s own functions, produced
+for study and preservation. Each function is a faithful translation of the
+original's logic, annotated with its original function address.
 
 The source lives in [`src/`](src/). It covers XexTool's own code — XEX parsing and
 optional-header handling, image load and build (uncompressed, basic and LZX), the
